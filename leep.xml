@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://danszymkowiak.github.io/feeds/leep.xml</id>
+  <title>LEEP news</title>
+  <updated>2026-11-02T00:00:00+00:00</updated>
+  <author>
+    <name>LEEP news</name>
+  </author>
+  <link href="https://leadelimination.org/news" rel="alternate"/>
+  <link href="https://danszymkowiak.github.io/feeds/leep.xml" rel="self"/>
+  <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>https://leadelimination.org/news/paint-samples-tested-in-malaysia-exceed-lead-limit</id>
+    <title>Paint samples tested in Malaysia exceed lead limit, as industry and consumer groups back a mandatory standard</title>
+    <updated>2026-11-02T00:00:00+00:00</updated>
+    <author>
+      <name>LEEP news</name>
+    </author>
+    <link href="https://leadelimination.org/news/paint-samples-tested-in-malaysia-exceed-lead-limit"/>
+    <summary>Lead found in solvent-based and aerosol paints at up to about 1,100 times the 90 ppm limit; coalition calls for Malaysia’s voluntary standard to be made mandatory.</summary>
+    <published>2026-11-02T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://leadelimination.org/news/announcing-local-action-fund-grantees</id>
+    <title>Announcing LEEP’s Local Action Fund Grantees</title>
+    <updated>2026-10-23T00:00:00+00:00</updated>
+    <author>
+      <name>LEEP news</name>
+    </author>
+    <link href="https://leadelimination.org/news/announcing-local-action-fund-grantees"/>
+    <summary>Our Local Action Fund provides grants to non-governmental organisations (NGOs), government institutions, and other organisations working to end lead exposure in their countries.</summary>
+    <published>2026-10-23T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://leadelimination.org/news/celebrating-lead-elimination-heroes</id>
+    <title>Celebrating Lead Elimination Heroes for ILPPW 2026</title>
+    <updated>2026-10-22T00:00:00+00:00</updated>
+    <author>
+      <name>LEEP news</name>
+    </author>
+    <link href="https://leadelimination.org/news/celebrating-lead-elimination-heroes"/>
+    <summary>We believe that with the right evidence and the right partnerships, we can protect millions of children from exposure to a dangerous toxin. This week, we express our gratitude to our partners who make this work possible.</summary>
+    <published>2026-10-22T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://leadelimination.org/news/opportunity-fund-grantees</id>
+    <title>Announcing LEEP’s Opportunity Fund Grantees</title>
+    <updated>2026-08-14T00:00:00+00:00</updated>
+    <author>
+      <name>LEEP news</name>
+    </author>
+    <link href="https://leadelimination.org/news/opportunity-fund-grantees"/>
+    <summary>We are excited to announce the first two rounds of grantees who will further inform our work on paint, traditional cosmetics, battery recycling, lead levels in water and cookware, information campaigns, and more.</summary>
+    <published>2026-08-14T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://leadelimination.org/news/new-research-drives-regulatory-action-in-the-democratic-republic-of-the-congo-drc</id>
+    <title>New Research Drives Regulatory Action in the Democratic Republic of the Congo</title>
+    <updated>2026-03-16T00:00:00+00:00</updated>
+    <author>
+      <name>LEEP news</name>
+    </author>
+    <link href="https://leadelimination.org/news/new-research-drives-regulatory-action-in-the-democratic-republic-of-the-congo-drc"/>
+    <summary>LEEP in partnership with the Office Congolais de Contrôle (OCC), the government conformity assessment agency under the Ministry of Commerce, conducted two studies to…</summary>
+    <published>2026-03-16T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://leadelimination.org/news/2025-in-review-advancing-lead-elimination-at-scale</id>
+    <title>2025 in Review: Advancing Lead Elimination at Scale</title>
+    <updated>2026-02-24T00:00:00+00:00</updated>
+    <author>
+      <name>LEEP news</name>
+    </author>
+    <link href="https://leadelimination.org/news/2025-in-review-advancing-lead-elimination-at-scale"/>
+    <summary>2025 was a year of remarkable growth and foundational progress for LEEP.</summary>
+    <published>2026-02-24T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://leadelimination.org/news/african-governments-convene-in-nairobi-to-accelerate-action-on-lead-paint-regulation</id>
+    <title>African Governments Convene in Nairobi to Accelerate Action on Lead Paint Regulations</title>
+    <updated>2026-01-28T00:00:00+00:00</updated>
+    <author>
+      <name>LEEP news</name>
+    </author>
+    <link href="https://leadelimination.org/news/african-governments-convene-in-nairobi-to-accelerate-action-on-lead-paint-regulation"/>
+    <summary>LEEP partners with governments and industries to eliminate lead exposure at the source.</summary>
+    <published>2026-01-28T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://leadelimination.org/news/pakistan-follow-up-paint-study</id>
+    <title>Pakistan Follow-up Paint Study Results</title>
+    <updated>2025-12-18T00:00:00+00:00</updated>
+    <author>
+      <name>LEEP news</name>
+    </author>
+    <link href="https://leadelimination.org/news/pakistan-follow-up-paint-study"/>
+    <summary>LEEP partners with governments and industries to eliminate lead exposure at the source.</summary>
+    <published>2025-12-18T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://leadelimination.org/news/southafricapaintstudy</id>
+    <title>Lead Paint Poisoning South Africa’s Children</title>
+    <updated>2025-11-18T00:00:00+00:00</updated>
+    <author>
+      <name>LEEP news</name>
+    </author>
+    <link href="https://leadelimination.org/news/southafricapaintstudy"/>
+    <summary>LEEP partners with governments and industries to eliminate lead exposure at the source.</summary>
+    <published>2025-11-18T00:00:00+00:00</published>
+  </entry>
+</feed>
