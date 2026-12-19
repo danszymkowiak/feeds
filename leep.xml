@@ -2,13 +2,24 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://danszymkowiak.github.io/feeds/leep.xml</id>
   <title>LEEP news</title>
-  <updated>2026-11-02T00:00:00+00:00</updated>
+  <updated>2026-12-17T00:00:00+00:00</updated>
   <author>
     <name>LEEP news</name>
   </author>
   <link href="https://leadelimination.org/news" rel="alternate"/>
   <link href="https://danszymkowiak.github.io/feeds/leep.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>https://leadelimination.org/news/ten-moments-of-impact-in-2026</id>
+    <title>Ten Moments of Impact in 2026</title>
+    <updated>2026-12-17T00:00:00+00:00</updated>
+    <author>
+      <name>LEEP news</name>
+    </author>
+    <link href="https://leadelimination.org/news/ten-moments-of-impact-in-2026"/>
+    <summary>As we look back on the past year, we are celebrating 10 significant moments of impact. From governments adopting lead paint regulations to new inroads in research, 2026 was an incredible year for scaling up our efforts to eliminate lead poisoning at the source.</summary>
+    <published>2026-12-17T00:00:00+00:00</published>
+  </entry>
   <entry>
     <id>https://leadelimination.org/news/paint-samples-tested-in-malaysia-exceed-lead-limit</id>
     <title>Paint samples tested in Malaysia exceed lead limit, as industry and consumer groups back a mandatory standard</title>
