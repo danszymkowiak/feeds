@@ -2,13 +2,24 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://danszymkowiak.github.io/feeds/leep.xml</id>
   <title>LEEP news</title>
-  <updated>2026-12-17T00:00:00+00:00</updated>
+  <updated>2026-12-21T00:00:00+00:00</updated>
   <author>
     <name>LEEP news</name>
   </author>
   <link href="https://leadelimination.org/news" rel="alternate"/>
   <link href="https://danszymkowiak.github.io/feeds/leep.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
+  <entry>
+    <id>https://leadelimination.org/news/beyond-paint-leep’s-strategic-expansion-for-2027</id>
+    <title>Beyond paint: LEEP’s strategic expansion for 2027</title>
+    <updated>2026-12-21T00:00:00+00:00</updated>
+    <author>
+      <name>LEEP news</name>
+    </author>
+    <link href="https://leadelimination.org/news/beyond-paint-leep’s-strategic-expansion-for-2027"/>
+    <summary>In 2027, LEEP will expand beyond paint, spices, and eyeliners to tackle at least four new sources of lead exposure, while keeping paint as our top priority.</summary>
+    <published>2026-12-21T00:00:00+00:00</published>
+  </entry>
   <entry>
     <id>https://leadelimination.org/news/ten-moments-of-impact-in-2026</id>
     <title>Ten Moments of Impact in 2026</title>
